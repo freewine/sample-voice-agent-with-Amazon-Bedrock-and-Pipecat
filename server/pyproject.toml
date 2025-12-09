@@ -1,0 +1,12 @@
+[project]
+name = "sample-voice-agent-with-Amazon-Bedrock-and-Pipecat"
+version = "0.1.0"
+description = "Voice Agent built with Amazon Nova/Nova Sonic models and pipecat framework."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[all]>=0.121.3",
+    "pipecat-ai[aws,aws-nova-sonic,silero,webrtc]>=0.0.97",
+    "python-dotenv>=1.2.1",
+    "uvicorn>=0.38.0",
+]
